@@ -1,0 +1,4 @@
+# Only needed to re-read the source PDF into data/raw/ (already done; the CSV is in the repo).
+# Install in a separate environment if required:  pip install -r requirements-extract.txt
+pdfplumber
+pandas

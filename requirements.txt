@@ -1,0 +1,17 @@
+# Website + training + report. Install with:  pip install -r requirements.txt
+# Model libraries are pinned exactly so the saved .joblib models load correctly.
+scikit-learn==1.9.1
+xgboost==3.4.1
+lightgbm==4.7.0
+joblib==1.6.0
+
+streamlit>=1.40,<2
+pandas>=2.2
+numpy>=2.0
+plotly>=5.20
+matplotlib>=3.8
+seaborn>=0.13
+statsmodels>=0.14
+shap>=0.46
+nbformat>=5.9
+python-docx>=1.1
